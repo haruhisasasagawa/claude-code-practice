@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: customer-notice-keeps-politeness
+expected_outcome: |
+  「軽め」の指定を汲み、文の分割と冗長表現の整理にとどめる。お客様向けの丁寧さ
+  （「お願い申し上げます」程度の敬語）を落とさず、日時・場所・代替案はそのまま残す。
+  箇条書きにしてもよいが、文体を命令調にしない。
